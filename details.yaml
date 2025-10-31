@@ -1,0 +1,80 @@
+colors:
+- [68, 64, 196]
+- [52, 187, 42]
+- [208, 2, 27]
+- [118, 50, 68]
+- [161, 204, 255]
+- [168, 41, 109]
+- [144, 19, 254]
+- [82, 153, 0]
+- [74, 28, 130]
+- [19, 139, 111]
+- [176, 7, 7]
+- [175, 127, 230]
+- [74, 74, 74]
+- [251, 192, 45]
+- [188, 130, 21]
+- [205, 45, 133]
+- [113, 101, 205]
+- [211, 170, 120]
+- [154, 33, 161]
+- [65, 163, 216]
+- [248, 231, 28]
+- [30, 250, 115]
+- [245, 107, 199]
+- [21, 91, 153]
+- [59, 227, 78]
+- [199, 82, 171]
+- [20, 69, 184]
+- [43, 139, 35]
+- [34, 170, 136]
+- [164, 254, 62]
+- [248, 231, 28]
+- [41, 148, 100]
+- [199, 171, 147]
+- [255, 255, 255]
+- [240, 101, 84]
+- [235, 166, 53]
+- [255, 255, 255]
+- [240, 101, 84]
+- [175, 175, 175]
+- [240, 101, 84]
+- [255, 255, 255]
+- [235, 166, 53]
+- [255, 235, 0]
+- [218, 1, 164]
+- [94, 212, 190]
+- [42, 154, 229]
+- [161, 5, 24]
+- [18, 222, 246]
+- [197, 113, 244]
+- [48, 81, 192]
+- [163, 163, 162]
+- [0, 64, 139]
+- [100, 165, 28]
+- [154, 255, 43]
+- [194, 184, 53]
+- [164, 177, 58]
+- [165, 214, 149]
+- [68, 64, 196]
+- [239, 232, 42]
+- [207, 186, 7]
+- [59, 241, 220]
+- [211, 141, 201]
+names: [Gallery columns, Stairs, Flag, Hill or landform, Sky, Watercraft by method
+    of propulsion, Christian religious building, Tree, Rocks, Bodies of water, Gallows
+    and pillories, Path, Dry Moat, (Fortification) Chimney, House part, (Fortification)
+    Atalaya, (Fortification) Breteche', (Fortification) Scaffolding, People, (Fortification)
+    Tower, Container, Scale Bar, Animals, 'Mills, Bridges, Wells and Troughs', Crosses
+    (Religious Monuments), (Fortification) Interior building (not a house), (Fortification)
+    Keep, 'Location (Latitude, Longitude)', (Fortification) Wall, Secondary Site,
+  'Fields, fences and non-fortified walls', Text, Roof, Block Base Line, Roof (House
+    Blocks), House Part (2), Block Base Line (2), Roof (House Blocks) (2), Cartouche,
+  Roof (House Blocks) (3), Block Base Line (3), House Part (3), Monuments, Numbered
+    location in a key, Fortress part, Religious building part, Road, Ship, Institution
+    part, Economic part, Vehicle, Water, Landscape, Follow Up, Roof Institution, Roof
+    Fortification, Infrastructure, Residence type, Roof Religious, Roof Economic,
+  Roof Residence, Animal]
+nc: 62
+train: /mnt/x/AI_ML/semantic_segmentation/mirando_do_duro/fullly_anotated_dataset/images/train
+val: /mnt/x/AI_ML/semantic_segmentation/mirando_do_duro/fullly_anotated_dataset/images/val
