@@ -1,0 +1,12 @@
+augment: True
+hsv_h: 0.015  # hue shift fraction
+hsv_s: 0.7    # saturation gain
+hsv_v: 0.4    # value (brightness) gain
+degrees: 10.0 # image rotation (+/-)
+translate: 0.1
+scale: 0.5
+shear: 0.0
+flipud: 0.0
+fliplr: 0.5
+mosaic: 1.0
+mixup: 0.1
