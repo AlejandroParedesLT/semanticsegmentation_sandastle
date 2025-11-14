@@ -61,7 +61,7 @@ colors:
 - [207, 186, 7]
 - [59, 241, 220]
 - [211, 141, 201]
-nc: 62
+nc: 66
 names: [Gallery columns, Stairs, Flag, Hill or landform, Sky, Watercraft by method of propulsion, Christian religious building, Tree, Rocks, Bodies of water, Gallows and pillories, Path, Dry Moat, (Fortification) Chimney, House part, (Fortification) Atalaya, (Fortification) Breteche', (Fortification) Scaffolding, People, (Fortification) Tower, Container, Scale Bar, Animals, Mills, Bridges, Wells and Troughs, Crosses (Religious Monuments), (Fortification) Interior building (not a house), (Fortification) Keep, Location (Latitude, Longitude), (Fortification) Wall, Secondary Site, Fields, fences and non-fortified walls, Text, Roof, Block Base Line, Roof (House Blocks), House Part (2), Block Base Line (2), Roof (House Blocks) (2), Cartouche, Roof (House Blocks) (3), Block Base Line (3), House Part (3), Monuments, Numbered location in a key, Fortress part, Religious building part, Road, Ship, Institution part, Economic part, Vehicle, Water, Landscape, Follow Up, Roof Institution, Roof Fortification, Infrastructure, Residence type, Roof Religious, Roof Economic, Roof Residence, Animal]
 train: /mnt/x/AI_ML/semantic_segmentation/mirando_do_duro/fullly_anotated_dataset/images/train
 val: /mnt/x/AI_ML/semantic_segmentation/mirando_do_duro/fullly_anotated_dataset/images/val
